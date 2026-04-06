@@ -1,0 +1,7 @@
+{
+  "name": "AItronics Showroom",
+  "description": "Premium AI-powered electronics showroom featuring the latest smartphones, smart home appliances, and next-gen gadgets.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
